@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi 👋🏾
 
-<!--
-**ginacodesdev/ginacodesdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Program Manager | Cybersecurity | AI Governance  
+SANS GIAC Certified | Security+ SY0-701 & CySA+ In Progress  
+Building in public. Learning out loud. 🔐
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔐 Certification Roadmap
+
+| Certification | Status |
+|--------------|--------|
+| SANS GIAC | ✅ Complete |
+| ITIL 4 | ✅ Complete |
+| CSM — Certified Scrum Master | ✅ Complete |
+| CompTIA Security+ SY0-701 | 🟡 In Progress |
+| CompTIA CySA+ | ⬜ Up Next |
+
+---
+
+## 📂 Featured Repositories
+
+| Repo | Description | Status |
+|------|-------------|--------|
+| [security-plus-sy0-701-study](https://github.com/ginacodesdev/security-plus-sy0-701-study) | Structured Security+ SY0-701 study repo — notes, scenario cards, practice questions | 🟡 Active |
+| cybersecurity-grc-journey | GRC frameworks, proactive security, and business impact — written for non-technical audiences | ⬜ Coming Soon |
+| cybersecurity-grc-analyst | Practical GRC analyst resources — frameworks, compliance, risk management, and program templates | ⬜ Coming Soon |
+| python-fundamentals | Python basics and beginner projects — rebuilding in public | ⬜ Coming Soon |
+| linux-fundamentals | Linux foundations — structured and accessible | ⬜ Coming Soon |
+| sans-instructor-journey | Tracking the path to becoming a SANS instructor | ⬜ Coming Soon | Goal of mine that I will make happen one day 
+| program-manager-resources | PM templates, RACI matrices, documentation frameworks for technical PMs | ⬜ Coming Soon |
+
+---
+
+## 🛠️ Skills and Tools
+
+| Category | Details |
+|----------|---------|
+| Program Management | Jira, Confluence, RACI, SDLC, Agile, Scrum |
+| Cybersecurity | GRC, MSSP Operations, Vulnerability Management, CTEM |
+| AI | AI Governance, AI Risk, Prompt Injection, Agentic AI |
+| Languages | Python, COBOL (learning), Markdown |
+| Technical Writing | Documentation, SOPs, Runbooks, Program Charters, Facilitator Guides, Confluence |
+| Certifications | SANS GIAC, CSM, Security+ SY0-701 (in progress) |
+
+---
+## 🎯 Goals in Progress
+
+| Goal | Notes |
+|------|-------|
+| CompTIA Security+ SY0-701 | Exam upcoming — actively studying |
+| CompTIA CySA+ | Follows Security+ |
+| SANS Instructor | Long-term goal — teaching, contributing to the industry, and building income through expertise |
+| Public Speaking | Building toward conference speaking, cybersecurity education, and community teaching |
+
+---
+
+> "Some milestones deserve to be remembered."
