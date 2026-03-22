@@ -41,7 +41,7 @@ Building in public. Learning out loud. 🔐
 | AI | AI Governance, AI Risk, Prompt Injection, Agentic AI |
 | Languages | Python, COBOL (learning), Markdown |
 | Technical Writing | Documentation, SOPs, Runbooks, Program Charters, Facilitator Guides, Confluence |
-| Certifications | SANS GIAC, CSM, Security+ SY0-701 (in progress) |
+| Certifications | SANS GIAC, ITIL 4, CSM, Security+ SY0-701 (in progress) |
 
 ---
 ## 🎯 Goals in Progress
