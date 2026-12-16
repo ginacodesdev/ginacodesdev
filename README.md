@@ -1,8 +1,10 @@
 # Hi 👋🏾
 
 **GRC & Risk Management | Cybersecurity | Technical Program Management | AI-Enabled Automation** 
-SANS GIAC Certified | Security+ SY0-701 & CySA+ In Progress  
-Building in public. Learning out loud. 🔐
+
+My professional experience spans cybersecurity program management, governance, risk and compliance, technology operations and AI-enabled automation. 
+
+I enjoy connecting people, processes and technology to solve problems, strengthen security, and improve operational efficiency. 
 
 ---
 
