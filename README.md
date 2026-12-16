@@ -34,7 +34,7 @@ I enjoy connecting people, processes and technology to solve problems, strengthe
 ---
 
 ## 🛠️ Skills and Tools
-
+![Technology Stack](https://skillicons.dev/icons?i=js,python,html,css,react,nodejs,express,postgres,git,github,vscode,postman,aws&perline=7) 
 | Category | Details |
 |----------|---------|
 | Governance, Risk & Compliance | Control Mapping, Audit Readiness, Compliance Management, IAM, RBAC, Vendor Assessments |
