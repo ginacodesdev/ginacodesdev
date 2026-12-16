@@ -62,7 +62,7 @@ I enjoy connecting people, processes and technology to solve problems, strengthe
 ---
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ginacodesdev&show_icons=true&theme=transparent&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ginacodesdev&show_icons=true&theme=transparent&hide_border=true&hide_rank=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=ginacodesdev&theme=transparent&hide_border=true)
 
