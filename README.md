@@ -1,6 +1,6 @@
 # Hi 👋🏾
 
-Program Manager | Cybersecurity | AI Governance  
+**GRC & Risk Management | Cybersecurity | Technical Program Management | AI-Enabled Automation** 
 SANS GIAC Certified | Security+ SY0-701 & CySA+ In Progress  
 Building in public. Learning out loud. 🔐
 
