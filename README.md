@@ -36,14 +36,17 @@ I enjoy connecting people, processes and technology to solve problems, strengthe
 
 | Category | Details |
 |----------|---------|
-| Program Management | Jira, Confluence, RACI, SDLC, Agile, Scrum |
-| Cybersecurity | GRC, MSSP Operations, Vulnerability Management, CTEM |
-| AI | AI Governance, AI Risk, Prompt Injection, Agentic AI |
-| Languages | Python, COBOL (learning), Markdown |
-| Technical Writing | Documentation, SOPs, Runbooks, Program Charters, Facilitator Guides, Confluence |
-| Certifications | SANS GIAC, ITIL 4, CSM, Security+ SY0-701 (in progress) |
+| Governance, Risk & Compliance | Control Mapping, Audit Readiness, Compliance Management, IAM, RBAC, Vendor Assessments |
+| Frameworks & Standards | NIST CSF 2.0, NIST 800-53, CIS Controls |
+| Cybersecurity | MSSP Operations, Vulnerability Management, CTEM, Security Awareness, Dark Web Monitoring |
+| AI & Automation | Anthropic API, Microsoft Copilot, AI Output Evaluation, Human-in-the-Loop Review, Workflow Automation |
+| Technical Program Management | Jira, Confluence, Agile, Scrum, RACI, SDLC |
+| Development & Data | JavaScript, Python, SQL, HTML, CSS, Markdown, Git, GitHub |
+| Technical Writing | SOPs, Runbooks, Program Charters, Process Documentation, Facilitator Guides |
+| Currently Exploring | ISO 42001, NIST AI RMF, EU AI Act, Agentic AI, React, Node.js, Express |
 
 ---
+
 ## 🎯 Goals in Progress
 
 | Goal | Notes |
