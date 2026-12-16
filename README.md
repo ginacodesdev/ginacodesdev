@@ -24,15 +24,11 @@ I enjoy connecting people, processes and technology to solve problems, strengthe
 
 ## 📂 Featured Repositories
 
-| Repo | Description | Status |
+|  Repo | Description | Status |
 |------|-------------|--------|
-| [security-plus-sy0-701-study](https://github.com/ginacodesdev/security-plus-sy0-701-study) | Structured Security+ SY0-701 study repo — notes, scenario cards, practice questions | 🟡 Active |
-| cybersecurity-grc-journey | GRC frameworks, proactive security, and business impact — written for non-technical audiences | ⬜ Coming Soon |
-| cybersecurity-grc-analyst | Practical GRC analyst resources — frameworks, compliance, risk management, and program templates | ⬜ Coming Soon |
-| python-fundamentals | Python basics and beginner projects — rebuilding in public | ⬜ Coming Soon |
-| linux-fundamentals | Linux foundations — structured and accessible | ⬜ Coming Soon |
-| sans-instructor-journey | Tracking the path to becoming a SANS instructor | ⬜ Coming Soon | Goal of mine that I will make happen one day 
-| program-manager-resources | PM templates, RACI matrices, documentation frameworks for technical PMs | ⬜ Coming Soon |
+| [Cybersecurity GRC Analyst](https://github.com/ginacodesdev/cybersecurity-grc-analyst) | GRC frameworks, compliance, risk management, remediation planning and audit readiness | 🟡 Ongoing |
+| [Learning and Searching, Oh My!](https://github.com/ginacodesdev/Learning_And_Searching_OhMy) | Collaborative hackathon project building a resource hub for new developers, focused on skills development, learning resources and career readiness | 🟡 In Development |
+| [Techie Vocab](https://github.com/ginacodesdev/techie-vocab) | A growing collection of technical terminology, definitions and learning references | 🟡 Ongoing |
 
 ---
 
