@@ -1,4 +1,5 @@
 # Hi 👋🏾
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1500&color=2F81F7&width=600&lines=Connecting+People+and+Technology;Cybersecurity+%7C+GRC+%7C+AI;Building.+Learning.+Sharing.;Always+Curious.+Always+Growing.)](https://git.io/typing-svg) 
 
 **GRC & Risk Management | Cybersecurity | Technical Program Management | AI-Enabled Automation** 
 
