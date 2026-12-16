@@ -51,10 +51,12 @@ I enjoy connecting people, processes and technology to solve problems, strengthe
 
 | Goal | Notes |
 |------|-------|
-| CompTIA Security+ SY0-701 | Exam upcoming — actively studying |
-| CompTIA CySA+ | Follows Security+ |
-| SANS Instructor | Long-term goal — teaching, contributing to the industry, and building income through expertise |
-| Public Speaking | Building toward conference speaking, cybersecurity education, and community teaching |
+| GRC Engineering | Building practical solutions for risk management, compliance and security automation |
+| AI Governance | Exploring responsible AI, risk frameworks and AI-enabled GRC solutions |
+| Software Engineering | Strengthening development skills and building applications that solve real-world problems |
+| SANS Instructor | Long-term goal of teaching and contributing to the cybersecurity community |
+| Public Speaking | Conference speaking, cybersecurity education and community teaching |
+| Technology, Media & Content Creation | Exploring technology through product unboxings, software and platform reviews, book reviews, educational videos and industry conversations |
 
 ---
 
