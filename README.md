@@ -66,4 +66,14 @@ I enjoy connecting people, processes and technology to solve problems, strengthe
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=ginacodesdev&theme=transparent&hide_border=true)
 
+---
+
+## 🐍 Contribution Journey
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ginacodesdev/ginacodesdev/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ginacodesdev/ginacodesdev/output/github-snake.svg">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/ginacodesdev/ginacodesdev/output/github-snake.svg">
+</picture>
+
 > "Some milestones deserve to be remembered."
