@@ -60,5 +60,10 @@ I enjoy connecting people, processes and technology to solve problems, strengthe
 | Technology, Media & Content Creation | Exploring technology through product unboxings, software and platform reviews, book reviews, educational videos and industry conversations |
 
 ---
+## 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ginacodesdev&show_icons=true&theme=transparent&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ginacodesdev&theme=transparent&hide_border=true)
 
 > "Some milestones deserve to be remembered."
