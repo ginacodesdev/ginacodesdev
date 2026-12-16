@@ -8,15 +8,17 @@ I enjoy connecting people, processes and technology to solve problems, strengthe
 
 ---
 
-## 🔐 Certification Roadmap
+## 🔐 Certifications & Professional Development 
 
 | Certification | Status |
 |--------------|--------|
-| SANS GIAC | ✅ Complete |
-| ITIL 4 | ✅ Complete |
-| CSM — Certified Scrum Master | ✅ Complete |
-| CompTIA Security+ SY0-701 | 🟡 In Progress |
-| CompTIA CySA+ | ⬜ Up Next |
+| GIAC Foundational Cybersecurity Technologies (GFACT) | ✅ Certified |
+| ITIL 4 Foundation| ✅ Certified |
+| Certified Scrum Master (CSM) | ✅ Certified |
+
+**Professional Development**
+- GIAC Subject Matter Expert(SME), 2026
+- Software Engineering, Techtonica (In Progress)
 
 ---
 
